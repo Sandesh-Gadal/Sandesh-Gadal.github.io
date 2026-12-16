@@ -1,0 +1,6 @@
+# Sandesh Gadal on GitHub Pages
+
+> Projects published by Sandesh Gadal.
+
+## Projects
+- [Tech Career Paths](https://sandesh-gadal.github.io/tech-career-paths/): free roadmaps for 90 tech careers, from beginner to advanced. Full index: https://sandesh-gadal.github.io/tech-career-paths/llms.txt

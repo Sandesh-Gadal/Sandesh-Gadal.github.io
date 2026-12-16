@@ -1,0 +1,5 @@
+Contact: https://github.com/Sandesh-Gadal/tech-career-paths/security/advisories/new
+Expires: 2027-12-16T00:00:00Z
+Policy: https://github.com/Sandesh-Gadal/tech-career-paths/blob/main/SECURITY.md
+Canonical: https://sandesh-gadal.github.io/.well-known/security.txt
+Preferred-Languages: en
